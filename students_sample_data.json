@@ -1,0 +1,121 @@
+[
+  {
+    "_id": {
+      "$oid": "6af5f7bc60acfad07b46e065"
+    },
+    "student_id": 2420345,
+    "age": 56,
+    "program": "BIT",
+    "course": "Advanced Databases Systems",
+    "year": 2,
+    "full_name": "Vinny Mwango"
+  },
+  {
+    "_id": {
+      "$oid": "6af5fafe60acfad07b46e067"
+    },
+    "student_id": 2420654,
+    "full_name": "Everis Mulenga",
+    "age": 18,
+    "program": "Cybersecurity",
+    "course": "Advanced Databases Systems",
+    "sex": "Male",
+    "year": 2
+  },
+  {
+    "_id": {
+      "$oid": "6af5fc0f60acfad07b46e069"
+    },
+    "student_id": 2534426,
+    "full_name": "Vidson Mwangosy",
+    "program": "BCS",
+    "course": "Advanced Databases Systems",
+    "age": 23,
+    "sex": "Male",
+    "year": 3
+  },
+  {
+    "_id": {
+      "$oid": "6af5fd3f60acfad07b46e06b"
+    },
+    "student_id": 2536389,
+    "full_name": "Noriah Mwango",
+    "program": "Software Engineering",
+    "course": "Advanced Databases Systems",
+    "age": 18,
+    "sex": "Female",
+    "year": 1
+  },
+  {
+    "_id": {
+      "$oid": "6af637d36b55edc431cc6240"
+    },
+    "student_id": 2435362,
+    "program": "BCS",
+    "course": "Advanced Databases Systems",
+    "age": 25,
+    "sex": "Male",
+    "year": 4,
+    "full_name": "Kunda Mwape"
+  },
+  {
+    "_id": {
+      "$oid": "6af6397d6b55edc431cc6242"
+    },
+    "student_id": 2435637,
+    "full_name": "Ngosa Makumbu",
+    "program": "Software Engineering",
+    "course": "Advanced Databases Systems",
+    "age": 19,
+    "sex": "Female",
+    "year": 3
+  },
+  {
+    "_id": {
+      "$oid": "6af63b1c6b55edc431cc6244"
+    },
+    "student_id": 2343567,
+    "full_name": "Felix Chizao",
+    "program": "BIT",
+    "course": "Advanced Databases Systems",
+    "age": 19,
+    "sex": "Male",
+    "year": 4
+  },
+  {
+    "_id": {
+      "$oid": "6af63bd66b55edc431cc6246"
+    },
+    "student_id": 1323425,
+    "full_name": "Mwansa Paul",
+    "program": "Software Engineering",
+    "course": "Advanced Databases Systems",
+    "age": 26,
+    "sex": "Male",
+    "year": 3
+  },
+  {
+    "_id": {
+      "$oid": "6af63d5d6b55edc431cc6248"
+    },
+    "full_name": "Jackson Kasanga",
+    "program": "BCS",
+    "course": "Advanced Databases Systems",
+    "sex": "Male",
+    "year": 4,
+    "student_id": 1233245,
+    "age": 16
+  },
+  {
+    "_id": {
+      "$oid": "6af63e676b55edc431cc624a"
+    },
+    "student_id": 2453236,
+    "full_name": "Micheal Chisanga",
+    "program": "Software Engineering",
+    "course": "Advanced Databases Systems",
+    "age": 20,
+    "sex": "Male",
+    "year": 4
+  }
+]
